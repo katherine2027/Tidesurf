@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login - TideSurf</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="login.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+      <img src="img/Multimedia (14).jpg" alt="logo">
+
+      <h2>Inicio de Sesión</h2>
+    </header>
+
+    <!-- LOGIN -->
+    <section class="login-section">
+
+      <div class="login-box">
+
+        <h1>Bienvenido a<br>TideSurf</h1>
+
+        <form action="login.php" method="POST">
+
+          <!-- EMAIL -->
+          <div class="input-group">
+            <i class="fa-solid fa-envelope"></i>
+
+            <input
+              type="email"
+              name="correo"
+              placeholder="Correo electrónico"
+              required
+            >
+          </div>
+
+          <!-- PASSWORD -->
+          <div class="input-group">
+            <i class="fa-solid fa-lock"></i>
+
+            <input
+              type="password"
+              name="password"
+              placeholder="Contraseña"
+              required
+            >
+
+            <i class="fa-solid fa-eye-slash"></i>
+          </div>
+
+          <a href="recuperar.php" class="forgot">
+            ¿Olvidé mi contraseña?
+          </a>
+
+          <!-- BOTÓN -->
+            <button type="button" class="btn-login" onclick="window.location.href='homepage.html'">
+                Iniciar Sesión
+            </button>
+
+        </form>
+
+        <p class="register">
+          No tienes cuenta?
+          <a href="registro.php">Regístrate</a>
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+</body>
+</html>

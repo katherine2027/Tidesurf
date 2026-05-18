@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ececec;
+}
+
+/* HEADER */
+.header{
+    width:100%;
+    height:70px;
+    background:#c9d9e7;
+
+    /* LINEA ROSADA ARRIBA */
+    border-top:4px solid #f8a9c7;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    position:relative;
+}
+
+.topbar{
+    width:100%;
+    height:80px;
+    background:#c9d7e5;
+
+    /* LINEA ROSADA ARRIBA */
+    border-top:4px solid #f8a9c7;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+}
+
+.topbar h1{
+    font-size:32px;
+}
+
+.logo{
+    width:60px;
+    position:absolute;
+    right:20px;
+}
+
+/* CONTENIDO */
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    margin-top:60px;
+}
+
+.card{
+    width:450px;
+    text-align:center;
+}
+
+.card h2{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.card p{
+    font-size:18px;
+    color:#555;
+    margin-bottom:25px;
+}
+
+/* INPUT */
+
+.input-group{
+    width:100%;
+    background:#dfe5ef;
+
+    border-radius:12px;
+    padding:18px;
+
+    display:flex;
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.input-group i{
+    font-size:20px;
+    color:#444;
+    margin-right:10px;
+}
+
+.input-group input{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    font-size:18px;
+}
+
+/* BOTONES */
+
+.btn{
+     width: 100%;
+  padding: 15px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #4facfe;
+  color: white;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  box-shadow: 0 0 10px rgba(79,172,254,0.6);
+}
+
+.btn:hover{
+    background:#2f8de6;
+}
+
+/* BOTON SECUNDARIO */
+
+.btn.secondary{
+    background:#6b7280;
+}
+
+.btn.secondary:hover{
+    background:#4b5563;
+}
+
+/* VOLVER */
+
+.back{
+    margin-top:20px;
+}
+
+.back a{
+    color:#4ea3f1;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+}

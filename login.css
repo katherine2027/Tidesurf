@@ -1,0 +1,182 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  background: #f3f3f3;
+}
+
+/* CONTENEDOR */
+.container{
+  width: 100%;
+  min-height: 100vh;
+  border: 2px solid #f8a9c7;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* HEADER */
+.header{
+  width: 100%;
+  height: 70px;
+  background: #c9d9e7;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+}
+
+/* LOGO DERECHA */
+.header img{
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+
+  position: absolute;
+  right: 20px;
+}
+
+/* TITULO HEADER */
+.header h2{
+  font-size: 30px;
+  font-weight: 500;
+  color: #111;
+}
+
+/* LOGIN */
+.login-section{
+  width: 100%;
+  padding: 60px 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.login-box{
+  width: 380px;
+  text-align: center;
+}
+
+/* TEXTO PRINCIPAL MÁS PEQUEÑO */
+.login-box h1{
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 700;
+  color: #000;
+
+  margin-bottom: 40px;
+}
+
+/* INPUTS */
+.input-group{
+  width: 100%;
+  background: #dfe7f3;
+
+  border-radius: 15px;
+
+  padding: 16px 18px;
+  margin-bottom: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.input-group i{
+  color: #444;
+  font-size: 20px;
+}
+
+.input-group input{
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+
+  font-size: 18px;
+  color: #000;
+}
+
+/* FORGOT PASSWORD */
+.forgot{
+  display: block;
+  text-align: right;
+
+  margin-top: -5px;
+  margin-bottom: 30px;
+
+  color: #58a8ff;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* BOTÓN */
+.btn-login{
+ width: 100%;
+  padding: 15px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #4facfe;
+  color: white;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  box-shadow: 0 0 10px rgba(79,172,254,0.6)
+}
+
+
+.btn-login:hover{
+  background: #abd6f3;
+}
+
+/* REGISTER */
+.register{
+  margin-top: 25px;
+  font-size: 18px;
+}
+
+.register a{
+  color: #49a5ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media(max-width: 500px){
+
+  .header h2{
+    font-size: 22px;
+  }
+
+  .header img{
+    width: 45px;
+    height: 45px;
+  }
+
+  .login-box h1{
+    font-size: 32px;
+  }
+
+  .input-group input{
+    font-size: 16px;
+  }
+
+  .btn-login{
+    font-size: 18px;
+  }
+
+}
